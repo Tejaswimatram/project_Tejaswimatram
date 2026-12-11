@@ -1,0 +1,12 @@
+torch
+torchvision
+transformers
+datasets
+pillow
+pandas
+numpy
+scikit-learn
+matplotlib
+nltk
+torchmetrics
+pyyaml
