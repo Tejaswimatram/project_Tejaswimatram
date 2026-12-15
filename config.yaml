@@ -1,0 +1,23 @@
+# Hyperparameters and experiment settings
+data:
+  dataset_name: "daniel3303/StoryReasoning"
+  min_frames: 4
+  max_frames: 10
+  target_samples: 200
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  seed: 42
+
+image:
+  resize: 224
+
+model:
+  embedding_dim: 256
+  lstm_hidden_dim: 256
+  num_lstm_layers: 1
+
+training:
+  batch_size: 8
+  learning_rate: 0.0001
+  num_epochs: 10
